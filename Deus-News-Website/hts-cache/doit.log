@@ -1,0 +1,8 @@
+-qwr3%e3C2%Ps2u1%s%uN0%I0p7DaK0c8T60R2H0%kf2A250000%c10#L5000000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://deothemes.com/envato/deus/html/ -O1 "E:\All Websites\Deus News Website" +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp
+File generated automatically on Tue, 14 Oct 2025 12:27:24, do NOT edit
+
+To update a mirror, just launch httrack without any parameters
+The existing cache will be used (and modified)
+To have other options, retype all parameters and launch HTTrack
+To continue an interrupted mirror, just launch httrack without any parameters
+

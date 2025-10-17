@@ -1,0 +1,42 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 14 Oct 2025 12:27:24 at https://deothemes.com/envato/deus/html/ +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp
+(winhttrack -qwr3%e3C2%Ps2u1%s%uN0%I0p7DaK0c8T60R2H0%kf2A250000%c10#L5000000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://deothemes.com/envato/deus/html/ -O1 "E:\All Websites\Deus News Website" +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+12:27:24	Warning: 	* security warning: maximum number of connections per second limited to 5.000000 to avoid server overload
+12:27:26	Error: 	"Internal Server Error" (500) after 2 retries at link https://deothemes.com/robots.txt (from primary/primary)
+12:28:30	Warning: 	Retry after error 500 (Internal Server Error) at link https://deothemes.com/envato/deus/html/single-post-1.html (from https://deothemes.com/envato/deus/html/)
+12:28:30	Warning: 	Retry after error 500 (Internal Server Error) at link https://deothemes.com/envato/deus/html/single-post-3.html (from https://deothemes.com/envato/deus/html/)
+12:28:30	Error: 	"Not Found" (404) at link https://deothemes.com/envato/deus/html/single-post-1.html (from https://deothemes.com/envato/deus/html/)
+12:28:31	Error: 	"Not Found" (404) at link https://deothemes.com/envato/deus/html/single-post-3.html (from https://deothemes.com/envato/deus/html/)
+12:28:31	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/js/lazysizes.min.js
+12:28:39	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/js/jquery.min.js
+12:28:40	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/js/bootstrap.min.js
+12:28:40	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/js/easing.min.js
+12:28:40	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/js/owl-carousel.min.js
+12:28:40	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/js/flickity.pkgd.min.js
+12:28:40	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/js/twitterFetcher_min.js
+12:28:41	Warning: 	Retry after error -4 (No data (connection closed)) at link https://deothemes.com/envato/deus/html/css/style.css (from https://deothemes.com/envato/deus/html/)
+12:28:42	Warning: 	Retry after error -4 (No data (connection closed)) at link https://deothemes.com/envato/deus/html/img/favicon.ico (from https://deothemes.com/envato/deus/html/)
+12:28:42	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/js/jquery.newsTicker.min.js
+12:28:42	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/js/modernizr.min.js
+12:28:42	Warning: 	Retry after error 500 (Internal Server Error) at link https://deothemes.com/envato/deus/html/img/apple-touch-icon.png (from https://deothemes.com/envato/deus/html/)
+12:28:42	Warning: 	HTML file (112642 bytes) retransferred due to lack of cache: https://deothemes.com/envato/deus/html/index.html
+12:28:42	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/js/scripts.js
+12:29:53	Warning: 	HTML file (30279 bytes) retransferred due to lack of cache: https://deothemes.com/envato/deus/html/single-post-1.html
+12:29:58	Error: 	"Not Found" (404) at link https://deothemes.com/envato/deus/html/single-post-1.html (from https://deothemes.com/envato/deus/html/)
+12:31:19	Error: 	"Not Found" (404) at link https://i.ytimg.com/vi/mn6Ia5e_suY/default.jpg (from https://deothemes.com/envato/deus/html/index-videos.html)
+12:31:21	Error: 	"Not Found" (404) at link https://i.ytimg.com/vi/E0wW9RwpG7M/default.jpg (from https://deothemes.com/envato/deus/html/index-music.html)
+12:31:22	Error: 	"Not Found" (404) at link https://deothemes.com/envato/deus/html/js/jquery.magnific-popup.min.js (from https://deothemes.com/envato/deus/html/single-post.html)
+12:31:22	Warning: 	HTML file (30279 bytes) retransferred due to lack of cache: https://deothemes.com/envato/deus/html/single-post-1.html
+12:31:27	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://deothemes.com/envato/deus/html/fonts/ui-icons.eot?44057230
+12:31:28	Error: 	"Not Found" (404) at link https://deothemes.com/envato/deus/html/single-post-1.html (from https://deothemes.com/envato/deus/html/)
+12:31:37	Warning: 	Retry after error 500 () at link https://deothemes.com/envato/deus/html/img/apple-touch-icon.png (from https://deothemes.com/envato/deus/html/)
+12:31:37	Error: 	"Not Found" (404) at link https://deothemes.com/envato/deus/html/css/owl.video.play.png (from https://deothemes.com/envato/deus/html/css/style.css)
+12:31:37	Error: 	"" (500) after 2 retries at link https://deothemes.com/envato/deus/html/img/apple-touch-icon.png (from https://deothemes.com/envato/deus/html/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 4 minutes 13 seconds : 166 links scanned, 214 files written (9563046 bytes overall) [6650871 bytes received at 26288 bytes/sec], 1982895 bytes transferred using HTTP compression in 59 files, ratio 23%, 3.6 requests per connection
+(10 errors, 21 warnings, 0 messages)
